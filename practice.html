@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cookie Example</title>
+</head>
+<body>
+
+    <h3>Cookie Example</h3>
+
+    <button onclick="createSessionCookie()">
+        Create Session Cookie
+    </button>
+
+    <button onclick="createPersistentCookie()">
+        Create Persistent Cookie
+    </button>
+
+    <button onclick="deleteCookie()">
+        Delete Cookie
+    </button>
+
+    <button onclick="showCookies()">
+        Show Cookies
+    </button>
+
+    <p id="result"></p>
+
+    <script>
+        // a) Create session cookie
+        function createSessionCookie() {
+            document.cookie = "username=Kazuto; path=/";
+            alert("Session cookie created!");
+        }
+
+        // b) Create persistent cookie
+        function createPersistentCookie() {
+            document.cookie =
+            "student=BCA; expires=Fri, 18 Dec 2026 23:59:59 GMT; path=/";
+
+            alert("Persistent cookie created!");
+        }
+
+        // c) Delete persistent cookie
+        function deleteCookie() {
+            document.cookie =
+            "student=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/";
+
+            alert("Cookie deleted!");
+        }
+
+        // d) Display all cookies
+        function showCookies() {
+            document.getElementById("result").innerHTML =
+            "Available Cookies: " + document.cookie;
+        }
+    </script>
+
+</body>
+</html>

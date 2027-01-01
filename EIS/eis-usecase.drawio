@@ -1,0 +1,266 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="jNPx5iYG7eO8j82VoTKw">
+    <mxGraphModel dx="1810" dy="1525" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;align=center;fontSize=20;fontStyle=1;" value="Examination Invigilator Scheduler — Use Case Diagram" vertex="1">
+          <mxGeometry height="37.18" width="720" x="81" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="boundary" parent="1" style="swimlane;html=1;startSize=32;fillColor=#f7faff;strokeColor=#355576;fontStyle=1;collapsible=0;" value="Scheduling System" vertex="1">
+          <mxGeometry height="1068.88" width="565" x="156" y="61.12" as="geometry" />
+        </mxCell>
+        <mxCell id="group17" parent="boundary" style="text;align=left;fontStyle=1;fontColor=#355576;fontSize=14;" value="Reports" vertex="1">
+          <mxGeometry height="22.31" width="300" x="23" y="978.88" as="geometry" />
+        </mxCell>
+        <mxCell id="group14" parent="boundary" style="text;align=left;fontStyle=1;fontColor=#355576;fontSize=14;" value="Invigilator duties" vertex="1">
+          <mxGeometry height="22.31" width="300" x="14" y="788.88" as="geometry" />
+        </mxCell>
+        <mxCell id="admin" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;" value="Administrator" vertex="1">
+          <mxGeometry height="92.95" width="60" x="54" y="642.03" as="geometry" />
+        </mxCell>
+        <mxCell id="group0" parent="1" style="text;align=left;fontStyle=1;fontColor=#355576;fontSize=14;" value="Dashboard" vertex="1">
+          <mxGeometry height="22.31" width="300" x="179" y="101.09" as="geometry" />
+        </mxCell>
+        <mxCell id="case0" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#e8f1fc;strokeColor=#355576;fontSize=14;" value="View dashboard" vertex="1">
+          <mxGeometry height="31.6" width="405" x="269" y="125.25" as="geometry" />
+        </mxCell>
+        <mxCell id="edge1" edge="1" parent="1" source="admin" style="endArrow=none;html=1;strokeColor=#91a6b9;edgeStyle=orthogonalEdgeStyle;" target="case0">
+          <mxGeometry relative="1" x="-0.0268" as="geometry">
+            <Array as="points">
+              <mxPoint x="50" y="650" />
+              <mxPoint x="50" y="170" />
+              <mxPoint x="471.5" y="170" />
+            </Array>
+            <mxPoint x="70" y="630" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="group1" parent="1" style="text;align=left;fontStyle=1;fontColor=#355576;fontSize=14;" value="Teachers" vertex="1">
+          <mxGeometry height="22.31" width="300" x="179" y="178.23" as="geometry" />
+        </mxCell>
+        <mxCell id="case1" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#e8f1fc;strokeColor=#355576;fontSize=14;" value="Add teacher" vertex="1">
+          <mxGeometry height="31.6" width="405" x="269" y="202.4" as="geometry" />
+        </mxCell>
+        <mxCell id="edge2" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#91a6b9;edgeStyle=orthogonalEdgeStyle;" target="case1">
+          <mxGeometry relative="1" x="-0.0514" as="geometry">
+            <Array as="points">
+              <mxPoint x="60" y="630" />
+              <mxPoint x="60" y="240" />
+              <mxPoint x="471.5" y="240" />
+            </Array>
+            <mxPoint x="60" y="630" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="case2" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#e8f1fc;strokeColor=#355576;fontSize=14;" value="Search and view teachers" vertex="1">
+          <mxGeometry height="31.6" width="405" x="269" y="246.08" as="geometry" />
+        </mxCell>
+        <mxCell id="edge3" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#91a6b9;edgeStyle=orthogonalEdgeStyle;" target="case2">
+          <mxGeometry relative="1" x="0.0029" as="geometry">
+            <Array as="points">
+              <mxPoint x="70" y="620" />
+              <mxPoint x="70" y="280" />
+              <mxPoint x="471.5" y="280" />
+            </Array>
+            <mxPoint x="70" y="630" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="case3" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#e8f1fc;strokeColor=#355576;fontSize=14;" value="Edit teacher" vertex="1">
+          <mxGeometry height="31.6" width="405" x="269" y="289.77" as="geometry" />
+        </mxCell>
+        <mxCell id="edge4" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#91a6b9;edgeStyle=orthogonalEdgeStyle;" target="case3">
+          <mxGeometry relative="1" x="-0.0116" as="geometry">
+            <Array as="points">
+              <mxPoint x="80" y="630" />
+              <mxPoint x="80" y="330" />
+              <mxPoint x="471.5" y="330" />
+            </Array>
+            <mxPoint x="80" y="630" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="case4" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#e8f1fc;strokeColor=#355576;fontSize=14;" value="Activate or deactivate teacher" vertex="1">
+          <mxGeometry height="31.6" width="405" x="269" y="333.45" as="geometry" />
+        </mxCell>
+        <mxCell id="edge5" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#91a6b9;edgeStyle=orthogonalEdgeStyle;" target="case4">
+          <mxGeometry relative="1" x="-0.0192" as="geometry">
+            <Array as="points">
+              <mxPoint x="84" y="370" />
+              <mxPoint x="471.5" y="370" />
+            </Array>
+            <mxPoint x="84" y="630" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="case5" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#e8f1fc;strokeColor=#355576;fontSize=14;" value="View teacher duty history" vertex="1">
+          <mxGeometry height="31.6" width="405" x="269" y="377.14" as="geometry" />
+        </mxCell>
+        <mxCell id="edge6" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#91a6b9;edgeStyle=orthogonalEdgeStyle;" target="case5">
+          <mxGeometry relative="1" x="-0.0311" as="geometry">
+            <Array as="points">
+              <mxPoint x="90" y="630" />
+              <mxPoint x="90" y="420" />
+              <mxPoint x="471.5" y="420" />
+            </Array>
+            <mxPoint x="90" y="630" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="group6" parent="1" style="text;align=left;fontStyle=1;fontColor=#355576;fontSize=14;" value="Examination halls" vertex="1">
+          <mxGeometry height="22.31" width="300" x="179" y="430.11" as="geometry" />
+        </mxCell>
+        <mxCell id="case6" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#e8f1fc;strokeColor=#355576;fontSize=14;" value="Add hall" vertex="1">
+          <mxGeometry height="31.6" width="405" x="269" y="454.28" as="geometry" />
+        </mxCell>
+        <mxCell id="edge7" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#91a6b9;edgeStyle=orthogonalEdgeStyle;" target="case6">
+          <mxGeometry relative="1" x="-0.0536" as="geometry">
+            <Array as="points">
+              <mxPoint x="100" y="490" />
+              <mxPoint x="471.5" y="490" />
+            </Array>
+            <mxPoint x="100" y="630" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="case7" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#e8f1fc;strokeColor=#355576;fontSize=14;" value="Search halls" vertex="1">
+          <mxGeometry height="31.6" width="405" x="269" y="497.97" as="geometry" />
+        </mxCell>
+        <mxCell id="edge8" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#91a6b9;edgeStyle=orthogonalEdgeStyle;">
+          <mxGeometry relative="1" x="-0.0372" as="geometry">
+            <Array as="points">
+              <mxPoint x="108.5" y="642.03" />
+              <mxPoint x="108.5" y="542.03" />
+              <mxPoint x="470" y="542.03" />
+            </Array>
+            <mxPoint x="98.5" y="642.03" as="sourcePoint" />
+            <mxPoint x="470" y="531.5999999999999" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="case8" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#e8f1fc;strokeColor=#355576;fontSize=14;" value="Edit hall" vertex="1">
+          <mxGeometry height="31.6" width="405" x="269" y="544.65" as="geometry" />
+        </mxCell>
+        <mxCell id="edge9" edge="1" parent="1" source="admin" style="endArrow=none;html=1;strokeColor=#91a6b9;edgeStyle=orthogonalEdgeStyle;" target="case8">
+          <mxGeometry relative="1" x="0.0005" as="geometry">
+            <Array as="points">
+              <mxPoint x="120" y="650" />
+              <mxPoint x="120" y="580" />
+              <mxPoint x="471.5" y="580" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="case9" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#e8f1fc;strokeColor=#355576;fontSize=14;" value="Activate or deactivate hall" vertex="1">
+          <mxGeometry height="31.6" width="405" x="269" y="588.34" as="geometry" />
+        </mxCell>
+        <mxCell id="edge10" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#91a6b9;edgeStyle=orthogonalEdgeStyle;" target="case9">
+          <mxGeometry relative="1" x="-0.1981" as="geometry">
+            <Array as="points">
+              <mxPoint x="140" y="660" />
+              <mxPoint x="140" y="640" />
+              <mxPoint x="471.5" y="640" />
+            </Array>
+            <mxPoint x="120" y="660" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="group10" parent="1" style="text;align=left;fontStyle=1;fontColor=#355576;fontSize=14;" value="Examinations" vertex="1">
+          <mxGeometry height="22.31" width="300" x="179" y="638.31" as="geometry" />
+        </mxCell>
+        <mxCell id="case10" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#e8f1fc;strokeColor=#355576;fontSize=14;" value="Create examination" vertex="1">
+          <mxGeometry height="31.6" width="405" x="269" y="662.48" as="geometry" />
+        </mxCell>
+        <mxCell id="edge11" edge="1" parent="1" source="admin" style="endArrow=none;html=1;strokeColor=#91a6b9;edgeStyle=orthogonalEdgeStyle;" target="case10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="case11" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#e8f1fc;strokeColor=#355576;fontSize=14;" value="Search and filter examinations" vertex="1">
+          <mxGeometry height="31.6" width="405" x="269" y="704.17" as="geometry" />
+        </mxCell>
+        <mxCell id="edge12" edge="1" parent="1" source="admin" style="endArrow=none;html=1;strokeColor=#91a6b9;edgeStyle=orthogonalEdgeStyle;" target="case11">
+          <mxGeometry relative="1" x="-0.0686" as="geometry">
+            <Array as="points">
+              <mxPoint x="191.5" y="700" />
+              <mxPoint x="191.5" y="720" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="case12" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#e8f1fc;strokeColor=#355576;fontSize=14;" value="Edit examination" vertex="1">
+          <mxGeometry height="31.6" width="405" x="269" y="749.85" as="geometry" />
+        </mxCell>
+        <mxCell id="edge13" edge="1" parent="1" source="admin" style="endArrow=none;html=1;strokeColor=#91a6b9;edgeStyle=orthogonalEdgeStyle;" target="case12">
+          <mxGeometry relative="1" x="-0.016" as="geometry">
+            <Array as="points">
+              <mxPoint x="140" y="710" />
+              <mxPoint x="140" y="740" />
+              <mxPoint x="471.5" y="740" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="case13" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#e8f1fc;strokeColor=#355576;fontSize=14;" value="Cancel examination" vertex="1">
+          <mxGeometry height="31.6" width="405" x="269" y="793.54" as="geometry" />
+        </mxCell>
+        <mxCell id="edge14" edge="1" parent="1" source="admin" style="endArrow=none;html=1;strokeColor=#91a6b9;edgeStyle=orthogonalEdgeStyle;" target="case13">
+          <mxGeometry relative="1" x="-0.0372" as="geometry">
+            <Array as="points">
+              <mxPoint x="130" y="720" />
+              <mxPoint x="130" y="790" />
+              <mxPoint x="471.5" y="790" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="case14" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#e8f1fc;strokeColor=#355576;fontSize=14;" value="Assign invigilator" vertex="1">
+          <mxGeometry height="31.6" width="405" x="269" y="870.68" as="geometry" />
+        </mxCell>
+        <mxCell id="edge15" edge="1" parent="1" source="admin" style="endArrow=none;html=1;strokeColor=#91a6b9;edgeStyle=orthogonalEdgeStyle;" target="case14">
+          <mxGeometry relative="1" x="-0.0485" as="geometry">
+            <Array as="points">
+              <mxPoint x="120" y="730" />
+              <mxPoint x="120" y="850" />
+              <mxPoint x="471.5" y="850" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="case15" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#e8f1fc;strokeColor=#355576;fontSize=14;" value="View assignments" vertex="1">
+          <mxGeometry height="31.6" width="405" x="269" y="914.37" as="geometry" />
+        </mxCell>
+        <mxCell id="edge16" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#91a6b9;edgeStyle=orthogonalEdgeStyle;" target="case15">
+          <mxGeometry relative="1" x="-0.1006" as="geometry">
+            <Array as="points">
+              <mxPoint x="110" y="910" />
+              <mxPoint x="471.5" y="910" />
+            </Array>
+            <mxPoint x="110" y="760" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="case16" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#e8f1fc;strokeColor=#355576;fontSize=14;" value="Cancel assignment" vertex="1">
+          <mxGeometry height="31.6" width="405" x="269" y="958.05" as="geometry" />
+        </mxCell>
+        <mxCell id="edge17" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#91a6b9;edgeStyle=orthogonalEdgeStyle;" target="case16">
+          <mxGeometry relative="1" x="-0.073" as="geometry">
+            <Array as="points">
+              <mxPoint x="100" y="950" />
+              <mxPoint x="471.5" y="950" />
+            </Array>
+            <mxPoint x="100" y="760" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="case17" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#e8f1fc;strokeColor=#355576;fontSize=14;" value="View and print examination roster" vertex="1">
+          <mxGeometry height="31.6" width="405" x="269" y="1035.2" as="geometry" />
+        </mxCell>
+        <mxCell id="edge18" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#91a6b9;edgeStyle=orthogonalEdgeStyle;" target="case17">
+          <mxGeometry relative="1" x="-0.0467" as="geometry">
+            <Array as="points">
+              <mxPoint x="90" y="1030" />
+              <mxPoint x="471.5" y="1030" />
+            </Array>
+            <mxPoint x="90" y="760" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="case18" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#e8f1fc;strokeColor=#355576;fontSize=14;" value="View and print teacher duty report" vertex="1">
+          <mxGeometry height="31.6" width="405" x="269" y="1078.88" as="geometry" />
+        </mxCell>
+        <mxCell id="edge19" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#91a6b9;edgeStyle=orthogonalEdgeStyle;" target="case18">
+          <mxGeometry relative="1" x="-0.0346" as="geometry">
+            <Array as="points">
+              <mxPoint x="84" y="1070" />
+              <mxPoint x="471.5" y="1070" />
+            </Array>
+            <mxPoint x="84" y="760" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

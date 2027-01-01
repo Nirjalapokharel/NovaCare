@@ -1,0 +1,322 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="UE9SDfNPO0gYcHbJPfzA">
+    <mxGraphModel dx="869" dy="732" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="AQJ5cGYFyiu6efzrUd7a-1" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="1085" width="780" x="20" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="title" parent="AQJ5cGYFyiu6efzrUd7a-1" style="text;html=0;align=center;verticalAlign=middle;fontColor=#243b53;fontSize=15;whiteSpace=wrap;fontSize=23;fontStyle=1;" value="Examination Invigilator Scheduling System" vertex="1">
+          <mxGeometry height="26.26" width="640.89" x="100" y="-1" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" parent="AQJ5cGYFyiu6efzrUd7a-1" style="text;html=0;align=center;verticalAlign=middle;fontColor=#243b53;fontSize=15;whiteSpace=wrap;fontSize=16;" value="Use case diagram" vertex="1">
+          <mxGeometry height="19.35" width="509.79" x="130" y="33.64" as="geometry" />
+        </mxCell>
+        <mxCell id="boundary" parent="AQJ5cGYFyiu6efzrUd7a-1" style="swimlane;html=0;startSize=32;collapsible=0;fillColor=#f7faff;swimlaneFillColor=#ffffff;strokeColor=#38658a;fontColor=#243b53;fontStyle=1;fontSize=16;" value="Scheduling System" vertex="1">
+          <mxGeometry height="1029.7133757961783" width="663.9669421487603" x="109.58677685950413" y="55.28662420382165" as="geometry" />
+        </mxCell>
+        <mxCell id="actor" parent="AQJ5cGYFyiu6efzrUd7a-1" style="shape=umlActor;html=0;verticalLabelPosition=bottom;verticalAlign=top;fontSize=15;fontColor=#243b53;" value="College&#xa;Administrator" vertex="1">
+          <mxGeometry height="76.01910828025477" width="58.01652892561983" x="-0.004297520661157961" y="493.004203821656" as="geometry" />
+        </mxCell>
+        <mxCell id="dashboard" parent="AQJ5cGYFyiu6efzrUd7a-1" style="ellipse;whiteSpace=wrap;html=0;fillColor=#e8f1fc;strokeColor=#38658a;fontColor=#243b53;fontSize=15;" value="View dashboard" vertex="1">
+          <mxGeometry height="34.554140127388536" width="212.72727272727272" x="161.15702479338842" y="92.38535031847134" as="geometry" />
+        </mxCell>
+        <mxCell id="assocdashboard" edge="1" parent="AQJ5cGYFyiu6efzrUd7a-1" source="actor" style="html=0;strokeColor=#38658a;strokeWidth=1.5;fontSize=13;labelBackgroundColor=#ffffff;endArrow=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="dashboard" value="">
+          <mxGeometry relative="1" x="0.0121" as="geometry">
+            <Array as="points">
+              <mxPoint x="87.02479338842974" y="532.1337579617834" />
+              <mxPoint x="87.02" y="109.66" />
+              <mxPoint x="120" y="109.66" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="addTeacher" parent="AQJ5cGYFyiu6efzrUd7a-1" style="ellipse;whiteSpace=wrap;html=0;fillColor=#e8f1fc;strokeColor=#38658a;fontColor=#243b53;fontSize=15;" value="Add teacher" vertex="1">
+          <mxGeometry height="34.554140127388536" width="212.72727272727272" x="161.15702479338842" y="137.52547770700636" as="geometry" />
+        </mxCell>
+        <mxCell id="assocaddTeacher" edge="1" parent="AQJ5cGYFyiu6efzrUd7a-1" source="actor" style="html=0;strokeColor=#38658a;strokeWidth=1.5;fontSize=13;labelBackgroundColor=#ffffff;endArrow=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="addTeacher" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="87.02479338842974" y="532.1337579617834" />
+              <mxPoint x="87.02479338842974" y="154.80254777070064" />
+              <mxPoint x="145.04132231404958" y="154.80254777070064" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="viewTeacher" parent="AQJ5cGYFyiu6efzrUd7a-1" style="ellipse;whiteSpace=wrap;html=0;fillColor=#e8f1fc;strokeColor=#38658a;fontColor=#243b53;fontSize=15;" value="Search and view teachers" vertex="1">
+          <mxGeometry height="34.554140127388536" width="212.72727272727272" x="161.15702479338842" y="188.6656050955414" as="geometry" />
+        </mxCell>
+        <mxCell id="assocviewTeacher" edge="1" parent="AQJ5cGYFyiu6efzrUd7a-1" source="actor" style="html=0;strokeColor=#38658a;strokeWidth=1.5;fontSize=13;labelBackgroundColor=#ffffff;endArrow=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="viewTeacher" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="87.02479338842974" y="532.1337579617834" />
+              <mxPoint x="87.02479338842974" y="205.94267515923565" />
+              <mxPoint x="145.04132231404958" y="205.94267515923565" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="editTeacher" parent="AQJ5cGYFyiu6efzrUd7a-1" style="ellipse;whiteSpace=wrap;html=0;fillColor=#e8f1fc;strokeColor=#38658a;fontColor=#243b53;fontSize=15;" value="Edit teacher" vertex="1">
+          <mxGeometry height="34.554140127388536" width="212.72727272727272" x="161.15702479338842" y="239.80573248407643" as="geometry" />
+        </mxCell>
+        <mxCell id="assoceditTeacher" edge="1" parent="AQJ5cGYFyiu6efzrUd7a-1" source="actor" style="html=0;strokeColor=#38658a;strokeWidth=1.5;fontSize=13;labelBackgroundColor=#ffffff;endArrow=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="editTeacher" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="87.02479338842974" y="532.1337579617834" />
+              <mxPoint x="87.02479338842974" y="257.0828025477707" />
+              <mxPoint x="145.04132231404958" y="257.0828025477707" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="teacherStatus" parent="AQJ5cGYFyiu6efzrUd7a-1" style="ellipse;whiteSpace=wrap;html=0;fillColor=#e8f1fc;strokeColor=#38658a;fontColor=#243b53;fontSize=13;" value="Activate or deactivate teacher" vertex="1">
+          <mxGeometry height="34.554140127388536" width="212.72727272727272" x="161.15702479338842" y="290.94585987261144" as="geometry" />
+        </mxCell>
+        <mxCell id="assocteacherStatus" edge="1" parent="AQJ5cGYFyiu6efzrUd7a-1" source="actor" style="html=0;strokeColor=#38658a;strokeWidth=1.5;fontSize=13;labelBackgroundColor=#ffffff;endArrow=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="teacherStatus" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="87.02479338842974" y="532.1337579617834" />
+              <mxPoint x="87.02479338842974" y="308.2229299363057" />
+              <mxPoint x="145.04132231404958" y="308.2229299363057" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="history" parent="AQJ5cGYFyiu6efzrUd7a-1" style="ellipse;whiteSpace=wrap;html=0;fillColor=#e8f1fc;strokeColor=#38658a;fontColor=#243b53;fontSize=15;" value="View teacher duty history" vertex="1">
+          <mxGeometry height="34.554140127388536" width="212.72727272727272" x="161.15702479338842" y="342.0859872611465" as="geometry" />
+        </mxCell>
+        <mxCell id="addHall" parent="AQJ5cGYFyiu6efzrUd7a-1" style="ellipse;whiteSpace=wrap;html=0;fillColor=#e8f1fc;strokeColor=#38658a;fontColor=#243b53;fontSize=15;" value="Add hall" vertex="1">
+          <mxGeometry height="34.554140127388536" width="212.72727272727272" x="161.15702479338842" y="393.2261146496815" as="geometry" />
+        </mxCell>
+        <mxCell id="assocaddHall" edge="1" parent="AQJ5cGYFyiu6efzrUd7a-1" source="actor" style="html=0;strokeColor=#38658a;strokeWidth=1.5;fontSize=13;labelBackgroundColor=#ffffff;endArrow=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="addHall" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="87.02479338842974" y="532.1337579617834" />
+              <mxPoint x="87.02479338842974" y="410.5031847133758" />
+              <mxPoint x="145.04132231404958" y="410.5031847133758" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="searchHall" parent="AQJ5cGYFyiu6efzrUd7a-1" style="ellipse;whiteSpace=wrap;html=0;fillColor=#e8f1fc;strokeColor=#38658a;fontColor=#243b53;fontSize=15;" value="Search halls" vertex="1">
+          <mxGeometry height="34.554140127388536" width="212.72727272727272" x="161.15702479338842" y="444.3662420382165" as="geometry" />
+        </mxCell>
+        <mxCell id="assocsearchHall" edge="1" parent="AQJ5cGYFyiu6efzrUd7a-1" source="actor" style="html=0;strokeColor=#38658a;strokeWidth=1.5;fontSize=13;labelBackgroundColor=#ffffff;endArrow=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="searchHall" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="87.02479338842974" y="532.1337579617834" />
+              <mxPoint x="87.02479338842974" y="461.6433121019108" />
+              <mxPoint x="145.04132231404958" y="461.6433121019108" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="editHall" parent="AQJ5cGYFyiu6efzrUd7a-1" style="ellipse;whiteSpace=wrap;html=0;fillColor=#e8f1fc;strokeColor=#38658a;fontColor=#243b53;fontSize=15;" value="Edit hall" vertex="1">
+          <mxGeometry height="34.554140127388536" width="212.72727272727272" x="161.15702479338842" y="495.5063694267516" as="geometry" />
+        </mxCell>
+        <mxCell id="assoceditHall" edge="1" parent="AQJ5cGYFyiu6efzrUd7a-1" source="actor" style="html=0;strokeColor=#38658a;strokeWidth=1.5;fontSize=13;labelBackgroundColor=#ffffff;endArrow=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="editHall" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="87.02479338842974" y="532.1337579617834" />
+              <mxPoint x="87.02479338842974" y="512.7834394904459" />
+              <mxPoint x="145.04132231404958" y="512.7834394904459" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hallStatus" parent="AQJ5cGYFyiu6efzrUd7a-1" style="ellipse;whiteSpace=wrap;html=0;fillColor=#e8f1fc;strokeColor=#38658a;fontColor=#243b53;fontSize=15;" value="Activate or deactivate hall" vertex="1">
+          <mxGeometry height="34.554140127388536" width="212.72727272727272" x="161.15702479338842" y="546.6464968152866" as="geometry" />
+        </mxCell>
+        <mxCell id="assochallStatus" edge="1" parent="AQJ5cGYFyiu6efzrUd7a-1" source="actor" style="html=0;strokeColor=#38658a;strokeWidth=1.5;fontSize=13;labelBackgroundColor=#ffffff;endArrow=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="hallStatus" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="87.02479338842974" y="532.1337579617834" />
+              <mxPoint x="87.02479338842974" y="563.9235668789809" />
+              <mxPoint x="145.04132231404958" y="563.9235668789809" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="createExam" parent="AQJ5cGYFyiu6efzrUd7a-1" style="ellipse;whiteSpace=wrap;html=0;fillColor=#e8f1fc;strokeColor=#38658a;fontColor=#243b53;fontSize=15;" value="Create examination" vertex="1">
+          <mxGeometry height="34.554140127388536" width="212.72727272727272" x="161.15702479338842" y="597.7866242038216" as="geometry" />
+        </mxCell>
+        <mxCell id="assoccreateExam" edge="1" parent="AQJ5cGYFyiu6efzrUd7a-1" source="actor" style="html=0;strokeColor=#38658a;strokeWidth=1.5;fontSize=13;labelBackgroundColor=#ffffff;endArrow=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="createExam" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="87.02479338842974" y="532.1337579617834" />
+              <mxPoint x="87.02479338842974" y="615.0636942675159" />
+              <mxPoint x="145.04132231404958" y="615.0636942675159" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="searchExam" parent="AQJ5cGYFyiu6efzrUd7a-1" style="ellipse;whiteSpace=wrap;html=0;fillColor=#e8f1fc;strokeColor=#38658a;fontColor=#243b53;fontSize=13;" value="Search and filter examinations" vertex="1">
+          <mxGeometry height="34.554140127388536" width="212.72727272727272" x="161.15702479338842" y="648.9267515923566" as="geometry" />
+        </mxCell>
+        <mxCell id="assocsearchExam" edge="1" parent="AQJ5cGYFyiu6efzrUd7a-1" source="actor" style="html=0;strokeColor=#38658a;strokeWidth=1.5;fontSize=13;labelBackgroundColor=#ffffff;endArrow=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="searchExam" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="87.02479338842974" y="532.1337579617834" />
+              <mxPoint x="87.02479338842974" y="666.2038216560509" />
+              <mxPoint x="145.04132231404958" y="666.2038216560509" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="editExam" parent="AQJ5cGYFyiu6efzrUd7a-1" style="ellipse;whiteSpace=wrap;html=0;fillColor=#e8f1fc;strokeColor=#38658a;fontColor=#243b53;fontSize=15;" value="Edit examination" vertex="1">
+          <mxGeometry height="34.554140127388536" width="212.72727272727272" x="161.15702479338842" y="700.0668789808917" as="geometry" />
+        </mxCell>
+        <mxCell id="assoceditExam" edge="1" parent="AQJ5cGYFyiu6efzrUd7a-1" source="actor" style="html=0;strokeColor=#38658a;strokeWidth=1.5;fontSize=13;labelBackgroundColor=#ffffff;endArrow=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="editExam" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="87.02479338842974" y="532.1337579617834" />
+              <mxPoint x="87.02479338842974" y="717.343949044586" />
+              <mxPoint x="145.04132231404958" y="717.343949044586" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cancelExam" parent="AQJ5cGYFyiu6efzrUd7a-1" style="ellipse;whiteSpace=wrap;html=0;fillColor=#e8f1fc;strokeColor=#38658a;fontColor=#243b53;fontSize=15;" value="Cancel examination" vertex="1">
+          <mxGeometry height="34.554140127388536" width="212.72727272727272" x="161.15702479338842" y="751.2070063694267" as="geometry" />
+        </mxCell>
+        <mxCell id="assoccancelExam" edge="1" parent="AQJ5cGYFyiu6efzrUd7a-1" source="actor" style="html=0;strokeColor=#38658a;strokeWidth=1.5;fontSize=13;labelBackgroundColor=#ffffff;endArrow=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="cancelExam" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="87.02479338842974" y="532.1337579617834" />
+              <mxPoint x="87.02479338842974" y="768.484076433121" />
+              <mxPoint x="145.04132231404958" y="768.484076433121" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="assign" parent="AQJ5cGYFyiu6efzrUd7a-1" style="ellipse;whiteSpace=wrap;html=0;fillColor=#e8f1fc;strokeColor=#38658a;fontColor=#243b53;fontSize=15;" value="Assign invigilator" vertex="1">
+          <mxGeometry height="34.554140127388536" width="212.72727272727272" x="161.15702479338842" y="802.3471337579617" as="geometry" />
+        </mxCell>
+        <mxCell id="assocassign" edge="1" parent="AQJ5cGYFyiu6efzrUd7a-1" source="actor" style="html=0;strokeColor=#38658a;strokeWidth=1.5;fontSize=13;labelBackgroundColor=#ffffff;endArrow=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="assign" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="87.02479338842974" y="532.1337579617834" />
+              <mxPoint x="87.02479338842974" y="819.624203821656" />
+              <mxPoint x="145.04132231404958" y="819.624203821656" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="viewAssignments" parent="AQJ5cGYFyiu6efzrUd7a-1" style="ellipse;whiteSpace=wrap;html=0;fillColor=#e8f1fc;strokeColor=#38658a;fontColor=#243b53;fontSize=15;" value="View assignments" vertex="1">
+          <mxGeometry height="34.554140127388536" width="212.72727272727272" x="161.15702479338842" y="853.4872611464967" as="geometry" />
+        </mxCell>
+        <mxCell id="assocviewAssignments" edge="1" parent="AQJ5cGYFyiu6efzrUd7a-1" source="actor" style="html=0;strokeColor=#38658a;strokeWidth=1.5;fontSize=13;labelBackgroundColor=#ffffff;endArrow=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="viewAssignments" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="87.02479338842974" y="532.1337579617834" />
+              <mxPoint x="87.02479338842974" y="870.764331210191" />
+              <mxPoint x="145.04132231404958" y="870.764331210191" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cancelAssignment" parent="AQJ5cGYFyiu6efzrUd7a-1" style="ellipse;whiteSpace=wrap;html=0;fillColor=#e8f1fc;strokeColor=#38658a;fontColor=#243b53;fontSize=15;" value="Cancel assignment" vertex="1">
+          <mxGeometry height="34.554140127388536" width="212.72727272727272" x="161.15702479338842" y="904.6273885350317" as="geometry" />
+        </mxCell>
+        <mxCell id="roster" parent="AQJ5cGYFyiu6efzrUd7a-1" style="ellipse;whiteSpace=wrap;html=0;fillColor=#e8f1fc;strokeColor=#38658a;fontColor=#243b53;fontSize=15;" value="Print examination roster" vertex="1">
+          <mxGeometry height="34.554140127388536" width="212.72727272727272" x="161.15702479338842" y="955.7675159235669" as="geometry" />
+        </mxCell>
+        <mxCell id="assocroster" edge="1" parent="AQJ5cGYFyiu6efzrUd7a-1" source="actor" style="html=0;strokeColor=#38658a;strokeWidth=1.5;fontSize=13;labelBackgroundColor=#ffffff;endArrow=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="roster" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="87.02479338842974" y="532.1337579617834" />
+              <mxPoint x="87.02479338842974" y="973.0445859872611" />
+              <mxPoint x="145.04132231404958" y="973.0445859872611" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="report" parent="AQJ5cGYFyiu6efzrUd7a-1" style="ellipse;whiteSpace=wrap;html=0;fillColor=#e8f1fc;strokeColor=#38658a;fontColor=#243b53;fontSize=13;" value="View and print teacher duty report" vertex="1">
+          <mxGeometry height="34.554140127388536" width="212.72727272727272" x="161.15702479338842" y="1006.9076433121019" as="geometry" />
+        </mxCell>
+        <mxCell id="assocreport" edge="1" parent="AQJ5cGYFyiu6efzrUd7a-1" source="actor" style="html=0;strokeColor=#38658a;strokeWidth=1.5;fontSize=13;labelBackgroundColor=#ffffff;endArrow=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="report" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="87.02479338842974" y="532.1337579617834" />
+              <mxPoint x="87.02479338842974" y="1024.184713375796" />
+              <mxPoint x="145.04132231404958" y="1024.184713375796" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hallCheck" parent="AQJ5cGYFyiu6efzrUd7a-1" style="ellipse;whiteSpace=wrap;html=0;fillColor=#e8f1fc;strokeColor=#38658a;fontColor=#243b53;fontSize=15;" value="Check hall availability" vertex="1">
+          <mxGeometry height="34.554140127388536" width="209.50413223140495" x="535.0413223140496" y="597.7866242038216" as="geometry" />
+        </mxCell>
+        <mxCell id="teacherCheck" parent="AQJ5cGYFyiu6efzrUd7a-1" style="ellipse;whiteSpace=wrap;html=0;fillColor=#e8f1fc;strokeColor=#38658a;fontColor=#243b53;fontSize=15;" value="Check active teacher" vertex="1">
+          <mxGeometry height="34.554140127388536" width="209.50413223140495" x="535.0413223140496" y="729.7834394904459" as="geometry" />
+        </mxCell>
+        <mxCell id="examCheck" parent="AQJ5cGYFyiu6efzrUd7a-1" style="ellipse;whiteSpace=wrap;html=0;fillColor=#e8f1fc;strokeColor=#38658a;fontColor=#243b53;fontSize=13;" value="Check scheduled examination" vertex="1">
+          <mxGeometry height="34.554140127388536" width="209.50413223140495" x="535.0413223140496" y="778.1592356687897" as="geometry" />
+        </mxCell>
+        <mxCell id="duplicateCheck" parent="AQJ5cGYFyiu6efzrUd7a-1" style="ellipse;whiteSpace=wrap;html=0;fillColor=#e8f1fc;strokeColor=#38658a;fontColor=#243b53;fontSize=13;" value="Check duplicate assignment" vertex="1">
+          <mxGeometry height="34.554140127388536" width="209.50413223140495" x="535.0413223140496" y="826.5350318471337" as="geometry" />
+        </mxCell>
+        <mxCell id="conflictCheck" parent="AQJ5cGYFyiu6efzrUd7a-1" style="ellipse;whiteSpace=wrap;html=0;fillColor=#e8f1fc;strokeColor=#38658a;fontColor=#243b53;fontSize=13;" value="Check teacher time conflict" vertex="1">
+          <mxGeometry height="34.554140127388536" width="209.50413223140495" x="535.0413223140496" y="874.9108280254776" as="geometry" />
+        </mxCell>
+        <mxCell id="subjectCheck" parent="AQJ5cGYFyiu6efzrUd7a-1" style="ellipse;whiteSpace=wrap;html=0;fillColor=#e8f1fc;strokeColor=#38658a;fontColor=#243b53;fontSize=13;" value="Check own-subject restriction" vertex="1">
+          <mxGeometry height="34.554140127388536" width="209.50413223140495" x="535.0413223140496" y="923.2866242038216" as="geometry" />
+        </mxCell>
+        <mxCell id="createHall" edge="1" parent="AQJ5cGYFyiu6efzrUd7a-1" source="createExam" style="html=0;strokeColor=#38658a;strokeWidth=1.5;fontSize=13;labelBackgroundColor=#ffffff;dashed=1;endArrow=open;endFill=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="hallCheck" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="editHallCheck" edge="1" parent="AQJ5cGYFyiu6efzrUd7a-1" source="editExam" style="html=0;strokeColor=#38658a;strokeWidth=1.5;fontSize=13;labelBackgroundColor=#ffffff;dashed=1;endArrow=open;endFill=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="hallCheck" value="«include»">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="460.9090909090909" y="717.343949044586" />
+              <mxPoint x="460.9090909090909" y="615.0636942675159" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="includeteacherCheck" edge="1" parent="AQJ5cGYFyiu6efzrUd7a-1" source="assign" style="html=0;strokeColor=#38658a;strokeWidth=1.5;fontSize=13;labelBackgroundColor=#ffffff;dashed=1;endArrow=open;endFill=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="teacherCheck" value="«include»">
+          <mxGeometry relative="1" x="0.4434" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="409.3388429752066" y="819.624203821656" />
+              <mxPoint x="409.3388429752066" y="747.06050955414" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="includeexamCheck" edge="1" parent="AQJ5cGYFyiu6efzrUd7a-1" source="assign" style="html=0;strokeColor=#38658a;strokeWidth=1.5;fontSize=13;labelBackgroundColor=#ffffff;dashed=1;endArrow=open;endFill=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="examCheck" value="«include»">
+          <mxGeometry relative="1" x="0.2982" y="6" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="430.61157024793386" y="819.624203821656" />
+              <mxPoint x="430.61157024793386" y="795.436305732484" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="includeduplicateCheck" edge="1" parent="AQJ5cGYFyiu6efzrUd7a-1" source="assign" style="html=0;strokeColor=#38658a;strokeWidth=1.5;fontSize=13;labelBackgroundColor=#ffffff;dashed=1;endArrow=open;endFill=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;edgeStyle=orthogonalEdgeStyle;" target="duplicateCheck" value="«include»">
+          <mxGeometry relative="1" x="0.3101" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="489.9173553719008" y="819.624203821656" />
+              <mxPoint x="489.9173553719008" y="843.812101910828" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="includeconflictCheck" edge="1" parent="AQJ5cGYFyiu6efzrUd7a-1" source="assign" style="html=0;strokeColor=#38658a;strokeWidth=1.5;fontSize=12;labelBackgroundColor=#ffffff;dashed=1;endArrow=open;endFill=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;edgeStyle=orthogonalEdgeStyle;" target="conflictCheck" value="«include»">
+          <mxGeometry relative="1" x="0.4435" y="7" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="includesubjectCheck" edge="1" parent="AQJ5cGYFyiu6efzrUd7a-1" source="assign" style="html=0;strokeColor=#38658a;strokeWidth=1.5;fontSize=12;labelBackgroundColor=#ffffff;dashed=1;endArrow=open;endFill=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;edgeStyle=orthogonalEdgeStyle;" target="subjectCheck" value="«include»">
+          <mxGeometry relative="1" x="0.3263" y="6" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="431.900826446281" y="819.624203821656" />
+              <mxPoint x="431.900826446281" y="940.5636942675159" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="historyExtend" edge="1" parent="AQJ5cGYFyiu6efzrUd7a-1" source="history" style="html=0;strokeColor=#38658a;strokeWidth=1.5;fontSize=13;labelBackgroundColor=#ffffff;dashed=1;endArrow=open;endFill=0;exitX=1;exitY=0.5;entryX=1;entryY=0.5;" target="viewTeacher" value="«extend»">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="393.22314049586777" y="359.3630573248407" />
+              <mxPoint x="393.22314049586777" y="205.94267515923565" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cancelExtend" edge="1" parent="AQJ5cGYFyiu6efzrUd7a-1" source="cancelAssignment" style="html=0;strokeColor=#38658a;strokeWidth=1.5;fontSize=12;labelBackgroundColor=#ffffff;dashed=1;endArrow=open;endFill=0;exitX=1;exitY=0.5;entryX=1;entryY=0.5;" target="viewAssignments" value="«extend»">
+          <mxGeometry relative="1" x="-0.2079" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="390" y="921.904458598726" />
+              <mxPoint x="390" y="870.764331210191" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

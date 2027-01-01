@@ -1,0 +1,34 @@
+
+# User uploads
+images/uploads/*
+!images/uploads/.gitkeep
+
+# Logs
+*.log
+error_log
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+
+# IDE settings
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Dependencies
+/vendor/
+/node_modules/
+
+# Database backups
+*.bak
+*.backup
+*.dump
+
+config/db.local.php

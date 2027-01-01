@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Navy insulated water bottle">
+  <rect width="640" height="480" fill="#F1F5F9"/>
+  <rect x="40" y="40" width="560" height="400" rx="20" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="292" y="110" width="56" height="32" rx="8" fill="#334155"/>
+  <path d="M280 142 H360 L372 178 V330 A20 20 0 0 1 352 350 H288 A20 20 0 0 1 268 330 V178 Z" fill="#1D2B3E"/>
+  <rect x="284" y="210" width="72" height="12" rx="6" fill="#9B4500" opacity="0.85"/>
+  <path d="M286 180 V320" stroke="#475569" stroke-width="6" stroke-linecap="round" opacity="0.5"/>
+  <text x="320" y="402" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="600" fill="#475569">Insulated Water Bottle</text>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Tortoiseshell eyeglasses and case">
+  <rect width="640" height="480" fill="#F1F5F9"/>
+  <rect x="40" y="40" width="560" height="400" rx="20" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="190" y="265" width="260" height="70" rx="35" fill="#1D2B3E"/>
+  <path d="M196 300 H444" stroke="#475569" stroke-width="4"/>
+  <circle cx="248" cy="200" r="52" fill="#FFFFFF" fill-opacity="0.8" stroke="#9B4500" stroke-width="14"/>
+  <circle cx="392" cy="200" r="52" fill="#FFFFFF" fill-opacity="0.8" stroke="#9B4500" stroke-width="14"/>
+  <path d="M300 194 Q320 176 340 194" fill="none" stroke="#9B4500" stroke-width="12" stroke-linecap="round"/>
+  <line x1="168" y1="194" x2="196" y2="194" stroke="#9B4500" stroke-width="10" stroke-linecap="round"/>
+  <line x1="444" y1="194" x2="472" y2="194" stroke="#9B4500" stroke-width="10" stroke-linecap="round"/>
+  <text x="320" y="402" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="600" fill="#475569">Eyeglasses &amp; Case</text>
+</svg>

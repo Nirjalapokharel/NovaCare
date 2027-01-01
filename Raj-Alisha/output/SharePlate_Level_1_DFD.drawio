@@ -1,0 +1,167 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" modified="2026-10-07T05:10:20Z" agent="OpenAI Codex" version="24.7.17" type="device">
+  <diagram id="level1-shareplate" name="Level 1 DFD">
+    <mxGraphModel dx="1800" dy="1380" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1380" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="SharePlate | Data Flow Diagram (DFD Level 1)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#111111;fontColor=#FFFFFF;strokeColor=#111111;fontStyle=1;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="25" y="18" width="1690" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="3" value="&lt;b&gt;DONOR&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#222222;strokeWidth=2;fontSize=16;fontStyle=1;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="45" y="270" width="190" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="4" value="&lt;b&gt;RECIPIENT&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#222222;strokeWidth=2;fontSize=16;fontStyle=1;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="45" y="555" width="190" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="5" value="&lt;b&gt;ADMINISTRATOR&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#222222;strokeWidth=2;fontSize=16;fontStyle=1;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="45" y="985" width="190" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="6" value="&lt;b&gt;1.0&lt;/b&gt;&lt;br&gt;Manage User Accounts" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#222222;strokeWidth=1.8;fontSize=15;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="405" y="70" width="300" height="115" as="geometry" />
+        </mxCell>
+        <mxCell id="7" value="&lt;b&gt;2.0&lt;/b&gt;&lt;br&gt;Manage Food Listings" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#222222;strokeWidth=1.8;fontSize=15;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="405" y="285" width="300" height="115" as="geometry" />
+        </mxCell>
+        <mxCell id="8" value="&lt;b&gt;3.0&lt;/b&gt;&lt;br&gt;Search Available Food" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#222222;strokeWidth=1.8;fontSize=15;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="405" y="500" width="300" height="115" as="geometry" />
+        </mxCell>
+        <mxCell id="9" value="&lt;b&gt;4.0&lt;/b&gt;&lt;br&gt;Manage Food Requests" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#222222;strokeWidth=1.8;fontSize=15;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="405" y="715" width="300" height="115" as="geometry" />
+        </mxCell>
+        <mxCell id="10" value="&lt;b&gt;5.0&lt;/b&gt;&lt;br&gt;Manage System Records" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#222222;strokeWidth=1.8;fontSize=15;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="405" y="930" width="300" height="115" as="geometry" />
+        </mxCell>
+        <mxCell id="11" value="&lt;b&gt;6.0&lt;/b&gt;&lt;br&gt;Generate Reports" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#222222;strokeWidth=1.8;fontSize=15;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="405" y="1145" width="300" height="115" as="geometry" />
+        </mxCell>
+        <mxCell id="12" value="&lt;b&gt;D1&lt;/b&gt;&lt;br&gt;Users" style="shape=datastore;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#222222;strokeWidth=1.8;fontSize=15;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="1250" y="85" width="270" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="13" value="&lt;b&gt;D2&lt;/b&gt;&lt;br&gt;Food Listings" style="shape=datastore;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#222222;strokeWidth=1.8;fontSize=15;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="1250" y="440" width="270" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="14" value="&lt;b&gt;D3&lt;/b&gt;&lt;br&gt;Food Requests" style="shape=datastore;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#222222;strokeWidth=1.8;fontSize=15;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="1250" y="800" width="270" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="15" value="Registration / profile details" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#222222;strokeWidth=1.4;endArrow=block;endFill=1;fontSize=12;fontColor=#111111;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.32;entryX=0;entryY=0.25;" edge="1" parent="1" source="3" target="6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="16" value="Account confirmation / authentication result" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#222222;strokeWidth=1.4;endArrow=block;endFill=1;fontSize=12;fontColor=#111111;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.72;entryX=1;entryY=0.72;" edge="1" parent="1" source="6" target="3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="17" value="Registration / profile details" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#222222;strokeWidth=1.4;endArrow=block;endFill=1;fontSize=12;fontColor=#111111;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.18;entryX=0;entryY=0.42;" edge="1" parent="1" source="4" target="6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="18" value="Account confirmation / authentication result" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#222222;strokeWidth=1.4;endArrow=block;endFill=1;fontSize=12;fontColor=#111111;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.84;entryX=1;entryY=0.8;" edge="1" parent="1" source="6" target="4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="19" value="Administrator login credentials" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#222222;strokeWidth=1.4;endArrow=block;endFill=1;fontSize=12;fontColor=#111111;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.22;entryX=0;entryY=0.9;" edge="1" parent="1" source="5" target="6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="20" value="Authentication result" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#222222;strokeWidth=1.4;endArrow=block;endFill=1;fontSize=12;fontColor=#111111;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.96;entryX=1;entryY=0.82;" edge="1" parent="1" source="6" target="5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="21" value="New or updated user account data" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#222222;strokeWidth=1.4;endArrow=block;endFill=1;fontSize=12;fontColor=#111111;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.35;entryX=0;entryY=0.3;" edge="1" parent="1" source="6" target="12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="22" value="User profile and authentication data" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#222222;strokeWidth=1.4;endArrow=block;endFill=1;fontSize=12;fontColor=#111111;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.72;entryX=1;entryY=0.72;" edge="1" parent="1" source="12" target="6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="23" value="New / changed / deactivated listing details" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#222222;strokeWidth=1.4;endArrow=block;endFill=1;fontSize=12;fontColor=#111111;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.52;entryX=0;entryY=0.34;" edge="1" parent="1" source="3" target="7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="24" value="Listing confirmation / validation result" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#222222;strokeWidth=1.4;endArrow=block;endFill=1;fontSize=12;fontColor=#111111;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.68;entryX=1;entryY=0.68;" edge="1" parent="1" source="7" target="3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="25" value="Save or update listing record" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#222222;strokeWidth=1.4;endArrow=block;endFill=1;fontSize=12;fontColor=#111111;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.35;entryX=0;entryY=0.32;" edge="1" parent="1" source="7" target="13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="26" value="Donor listings / current availability" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#222222;strokeWidth=1.4;endArrow=block;endFill=1;fontSize=12;fontColor=#111111;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.7;entryX=1;entryY=0.72;" edge="1" parent="1" source="13" target="7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="27" value="Search terms and filter criteria" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#222222;strokeWidth=1.4;endArrow=block;endFill=1;fontSize=12;fontColor=#111111;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.44;entryX=0;entryY=0.35;" edge="1" parent="1" source="4" target="8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="28" value="Matching available listings" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#222222;strokeWidth=1.4;endArrow=block;endFill=1;fontSize=12;fontColor=#111111;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.7;entryX=1;entryY=0.7;" edge="1" parent="1" source="8" target="4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="29" value="Available, unexpired listing details" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#222222;strokeWidth=1.4;endArrow=block;endFill=1;fontSize=12;fontColor=#111111;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.38;entryX=1;entryY=0.72;" edge="1" parent="1" source="13" target="8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="30" value="New request / pending-request cancellation" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#222222;strokeWidth=1.4;endArrow=block;endFill=1;fontSize=12;fontColor=#111111;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.62;entryX=0;entryY=0.34;" edge="1" parent="1" source="4" target="9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="31" value="Request confirmation / current status" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#222222;strokeWidth=1.4;endArrow=block;endFill=1;fontSize=12;fontColor=#111111;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.76;entryX=1;entryY=0.74;" edge="1" parent="1" source="9" target="4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="32" value="Review request / accept / reject / collected status" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#222222;strokeWidth=1.4;endArrow=block;endFill=1;fontSize=12;fontColor=#111111;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.82;entryX=0;entryY=0.22;" edge="1" parent="1" source="3" target="9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="33" value="Requests for donor listings / decision confirmation" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#222222;strokeWidth=1.4;endArrow=block;endFill=1;fontSize=12;fontColor=#111111;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.84;entryX=1;entryY=0.86;" edge="1" parent="1" source="9" target="3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="34" value="Save request / status change" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#222222;strokeWidth=1.4;endArrow=block;endFill=1;fontSize=12;fontColor=#111111;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.34;entryX=0;entryY=0.3;" edge="1" parent="1" source="9" target="14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="35" value="Pending requests / request history" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#222222;strokeWidth=1.4;endArrow=block;endFill=1;fontSize=12;fontColor=#111111;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.72;entryX=1;entryY=0.72;" edge="1" parent="1" source="14" target="9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="36" value="Listing quantity and availability" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#222222;strokeWidth=1.4;endArrow=block;endFill=1;fontSize=12;fontColor=#111111;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.45;entryX=1;entryY=0.72;" edge="1" parent="1" source="13" target="9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="37" value="Updated remaining quantity / listing status" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#222222;strokeWidth=1.4;endArrow=block;endFill=1;fontSize=12;fontColor=#111111;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.8;entryX=0;entryY=0.82;" edge="1" parent="1" source="9" target="13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="38" value="User / listing / request management details" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#222222;strokeWidth=1.4;endArrow=block;endFill=1;fontSize=12;fontColor=#111111;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.56;entryX=0;entryY=0.34;" edge="1" parent="1" source="5" target="10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="39" value="Managed records / action confirmation" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#222222;strokeWidth=1.4;endArrow=block;endFill=1;fontSize=12;fontColor=#111111;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.74;entryX=1;entryY=0.72;" edge="1" parent="1" source="10" target="5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="40" value="Create / update / deactivate user account" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#222222;strokeWidth=1.4;endArrow=block;endFill=1;fontSize=12;fontColor=#111111;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.3;entryX=0;entryY=0.25;" edge="1" parent="1" source="10" target="12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="41" value="User records for administration" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#222222;strokeWidth=1.4;endArrow=block;endFill=1;fontSize=12;fontColor=#111111;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.8;entryX=1;entryY=0.78;" edge="1" parent="1" source="12" target="10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="42" value="Update / deactivate listing record" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#222222;strokeWidth=1.4;endArrow=block;endFill=1;fontSize=12;fontColor=#111111;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.48;entryX=0;entryY=0.48;" edge="1" parent="1" source="10" target="13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="43" value="Listing records for administration" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#222222;strokeWidth=1.4;endArrow=block;endFill=1;fontSize=12;fontColor=#111111;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.88;entryX=1;entryY=0.88;" edge="1" parent="1" source="13" target="10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="44" value="Review / update request record" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#222222;strokeWidth=1.4;endArrow=block;endFill=1;fontSize=12;fontColor=#111111;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.68;entryX=0;entryY=0.68;" edge="1" parent="1" source="10" target="14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="45" value="Request records for administration" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#222222;strokeWidth=1.4;endArrow=block;endFill=1;fontSize=12;fontColor=#111111;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.94;entryX=1;entryY=0.94;" edge="1" parent="1" source="14" target="10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="46" value="Report criteria / date range" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#222222;strokeWidth=1.4;endArrow=block;endFill=1;fontSize=12;fontColor=#111111;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.94;entryX=0;entryY=0.32;" edge="1" parent="1" source="5" target="11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="47" value="Listing / request / collection reports" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#222222;strokeWidth=1.4;endArrow=block;endFill=1;fontSize=12;fontColor=#111111;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.92;entryX=1;entryY=0.94;" edge="1" parent="1" source="11" target="5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="48" value="User totals and account records" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#222222;strokeWidth=1.4;endArrow=block;endFill=1;fontSize=12;fontColor=#111111;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.96;entryX=1;entryY=0.7;" edge="1" parent="1" source="12" target="11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="49" value="Listing and donation records" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#222222;strokeWidth=1.4;endArrow=block;endFill=1;fontSize=12;fontColor=#111111;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.98;entryX=1;entryY=0.82;" edge="1" parent="1" source="13" target="11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="50" value="Request and collection records" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#222222;strokeWidth=1.4;endArrow=block;endFill=1;fontSize=12;fontColor=#111111;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.99;entryX=1;entryY=0.94;" edge="1" parent="1" source="14" target="11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="51" value="External entity" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#222222;strokeWidth=1.5;fontSize=12;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="45" y="1285" width="175" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="52" value="Numbered process" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#222222;strokeWidth=1.5;fontSize=12;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="250" y="1285" width="190" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="53" value="Data store" style="shape=datastore;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#222222;strokeWidth=1.5;fontSize=12;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="470" y="1285" width="170" height="42" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
